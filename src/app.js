@@ -3,6 +3,7 @@ import express from 'express'
 import teacherRoutes from './routes/teacherRoutes.js'
 
 const manager = new AsyncTeacherManager()
+const teachers = []
 
 const app = express()
 const PORT = 3000
