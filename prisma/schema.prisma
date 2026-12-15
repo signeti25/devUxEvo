@@ -18,6 +18,7 @@ model Teacher {
   prenom  String
   email   String
   bureau  String
+  secret  String
 }
 
 model Messages {
