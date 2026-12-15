@@ -27,6 +27,7 @@ export class TeacherService {
       prenom: data.prenom.trim(),
       email: data.email.trim(),
       bureau: data.bureau.trim(),
+      secret: data.secret?.trim() || null,  
     })
   }
 
