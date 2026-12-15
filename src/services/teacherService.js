@@ -2,7 +2,7 @@ import { TeacherRepository } from '../repositories/teacherRepository.js'
 
 const teacherRepository = new TeacherRepository()
 
-const requiredFields = ['nom', 'prenom', 'email', 'bureau']
+const requiredFields = ['nom', 'prenom', 'email', 'bureau', 'secret']
 
 export class TeacherService {
   findAll() {
@@ -32,7 +32,7 @@ export class TeacherService {
   }
 
   update(id, data) {
-    const allowedFields = ['nom', 'prenom', 'email', 'bureau']
+    const allowedFields = ['nom', 'prenom', 'email', 'bureau', 'secret']
     const updates = Object.fromEntries(
       allowedFields
         .filter((field) => typeof data[field] === 'string')
