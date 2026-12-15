@@ -1,1 +1,21 @@
-/node_modules
+# Dependencies
+/node_modules/
+
+# Generated files
+/src/generated/prisma/
+package-lock.json
+
+# Environment files
+.env
+
+# Agent configuration
+.agents/
+.claude/
+.cursor/
+.devin/
+.windsurf/
+
+# Course session files
+.seance*
+.séance*
+
